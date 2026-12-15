@@ -1051,6 +1051,18 @@ require('lazy').setup({
     end,
   },
 
+  -- Option to center buffer
+  {
+    'shortcuts/no-neck-pain.nvim',
+    config = function()
+      require('no-neck-pain').setup {
+        width = 120,
+        mappings = { enabled = true, toggle = '<Leader>vv' },
+        autocmds = { enableOnVimEnter = true },
+      }
+    end,
+  },
+
   -- Lualine configuration
   {
     'nvim-lualine/lualine.nvim',
