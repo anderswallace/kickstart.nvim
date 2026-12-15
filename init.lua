@@ -1058,7 +1058,6 @@ require('lazy').setup({
       require('no-neck-pain').setup {
         width = 120,
         mappings = { enabled = true, toggle = '<Leader>vv' },
-        autocmds = { enableOnVimEnter = true },
       }
     end,
   },
